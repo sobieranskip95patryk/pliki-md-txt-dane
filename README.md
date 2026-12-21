@@ -21,10 +21,13 @@ Perspektywa Boga jest zabiegiem literackim. Tekst nie będzie przedstawiał wyge
 - `04_METODA_ZRODEL_I_NARRACJI.md` — standard faktów, interpretacji, teologii i fikcji.
 - `05_REJESTR_ZRODEL.md` — dokumenty źródłowe i ich ograniczenia.
 - `06_BRAKI_DANYCH_I_PYTANIA.md` — informacje potrzebne do dalszej pracy i zatwierdzenia autora.
+- `07_AUTOBIOGRAFIA_MASTER_STRUKTURA.md` — struktura prywatnego mastera autobiografii, bez wrażliwych treści.
+- `08_REJESTR_DOSWIADCZEN_I_PUNKTOW_ZWROTNYCH.md` — pusty szablon rejestru doświadczeń i myśli.
+- `09_POLITYKA_PUBLIKACJI_I_PRYWATNOSCI.md` — rozdzielenie materiału prywatnego i publicznego.
 
-## Ochrona prywatności
+## WAŻNE — widoczność repozytorium
 
-Repozytorium nie zawiera danych medycznych, informacji o uzależnieniach, intymnych szczegółów życia, danych rodziny ani innych wrażliwych informacji. Nie umieszcza się ich w wydaniu publicznym bez osobnej, jednoznacznej decyzji autora. Dane osób trzecich należy anonimizować lub pominąć.
+To repozytorium ma widoczność PUBLIC. Osobna gałąź GitHub nie jest prywatna. Nie umieszczać tu szczegółów diagnoz, leczenia, uzależnień, intymności, relacji rodzinnych ani prywatnych dokumentów. Pliki 07–08 są wyłącznie szablonami. Pełny MASTER BIOGRAFIA wymaga osobnego repozytorium ustawionego jako PRIVATE. Do wydania publicznego przenosić wyłącznie fragmenty zatwierdzone przez autora. Dane osób trzecich anonimizować lub pomijać.
 
 ## Status dowodowy
 
